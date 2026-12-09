@@ -1,0 +1,1 @@
+{"email":"hello@example.com","validSyntax":true,"deliverableLikely":true,"domain":"example.com","mxFound":true,"mxRecords":[""],"disposable":false,"freeProvider":false,"roleAccount":true,"emailProvider":"Custom / Self-Hosted","score":90,"verdict":"deliverable_role","latencyMs":1}
